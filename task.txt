@@ -1,0 +1,8 @@
+Get user: /users
+Get users with ID: /users/:ID
+
+create new user: /users
+
+patch user: /users/:id
+
+delete user: /users/:id
